@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ms. Madhumitha Konar - Frontend Developer, UI Engineer, JavaScript Specialist">
+    <meta name="author" content="Ms. Madhumitha Konar">
+    <meta name="theme-color" content="#0b0b0f">
+    
+    <title>Ms. Madhumitha Konar - Frontend Developer</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar__container">
+            <a href="#home" class="navbar__logo" aria-label="Madhumitha Konar - Home">MK</a>
+            <ul class="navbar__menu">
+                <li><a href="#about" class="navbar__link">About</a></li>
+                <li><a href="#skills" class="navbar__link">Skills</a></li>
+                <li><a href="#projects" class="navbar__link">Projects</a></li>
+                <li><a href="#experience" class="navbar__link">Experience</a></li>
+                <li><a href="#contact" class="navbar__link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" role="banner">
+        <div class="hero__container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__title">
+                        Ms. Madhumitha Konar
+                    </h1>
+                    <div class="hero__subtitle">
+                        <span class="role-animator" aria-label="Current role">Frontend Developer</span>
+                    </div>
+                    <p class="hero__description">
+                        Crafting elegant, performant interfaces with precision and care.
+                    </p>
+                </div>
+                
+                <div class="hero__cta">
+                    <a href="#projects" class="button button--primary" aria-label="View my projects">
+                        View My Work
+                        <span class="button__arrow">→</span>
+                    </a>
+                    <a href="#contact" class="button button--secondary" aria-label="Get in touch">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+
+            <!-- Profile Image with 3D Parallax -->
+            <div class="hero__image-container">
+                <div class="hero__image-wrapper">
+                    <div class="hero__image-glow" aria-hidden="true"></div>
+                    <div class="hero__image-frame">
+                        <img 
+                            src="assets/images/profile.png" 
+                            alt="Ms. Madhumitha Konar - Frontend Developer"
+                            class="hero__image"
+                            loading="eager"
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none">
+                <path d="M12 5v14M5 12l7 7 7-7"></path>
+            </svg>
+        </div>
+
+        <!-- Animated Background Elements -->
+        <div class="hero__background" aria-hidden="true">
+            <div class="gradient-orb gradient-orb--1"></div>
+            <div class="gradient-orb gradient-orb--2"></div>
+        </div>
+
+        <!-- Noise Overlay -->
+        <div class="hero__noise" aria-hidden="true"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section__title">About</h2>
+            
+            <div class="about__content">
+                <div class="about__text">
+                    <p>
+                        I'm a frontend developer with a deep passion for building interfaces that balance beauty with functionality. 
+                        Every line of code, every pixel, every interaction is intentional.
+                    </p>
+                    <p>
+                        I believe in semantic HTML, performance-first architecture, and accessibility from day one. 
+                        Code should be clean, readable, and maintainable—a reflection of professional craftsmanship.
+                    </p>
+                    <p>
+                        When I'm not writing code, I'm exploring new CSS techniques, optimizing runtime performance, 
+                        and thinking about the future of web development.
+                    </p>
+                </div>
+
+                <div class="about__stats">
+                    <div class="stat">
+                        <div class="stat__value">5+</div>
+                        <div class="stat__label">Years Experience</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat__value">50+</div>
+                        <div class="stat__label">Projects Delivered</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat__value">100%</div>
+                        <div class="stat__label">Accessibility Focus</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section__title">Skills</h2>
+            
+            <div class="skills__grid">
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <h3 class="skill-category__title">Frontend</h3>
+                    <ul class="skill-list">
+                        <li><code>HTML5</code></li>
+                        <li><code>CSS3 + Sass</code></li>
+                        <li><code>Vanilla JavaScript</code></li>
+                        <li><code>React.js</code></li>
+                        <li><code>Vue.js</code></li>
+                        <li><code>TypeScript</code></li>
+                    </ul>
+                </div>
+
+                <!-- Performance & Optimization -->
+                <div class="skill-category">
+                    <h3 class="skill-category__title">Performance</h3>
+                    <ul class="skill-list">
+                        <li><code>Web Performance</code></li>
+                        <li><code>Lighthouse</code></li>
+                        <li><code>Core Web Vitals</code></li>
+                        <li><code>Image Optimization</code></li>
+                        <li><code>Bundle Analysis</code></li>
+                        <li><code>CDN Strategy</code></li>
+                    </ul>
+                </div>
+
+                <!-- Tools & Workflow -->
+                <div class="skill-category">
+                    <h3 class="skill-category__title">Tools</h3>
+                    <ul class="skill-list">
+                        <li><code>Git & GitHub</code></li>
+                        <li><code>Webpack</code></li>
+                        <li><code>Vite</code></li>
+                        <li><code>DevTools</code></li>
+                        <li><code>Figma</code></li>
+                        <li><code>VS Code</code></li>
+                    </ul>
+                </div>
+
+                <!-- Specialization -->
+                <div class="skill-category">
+                    <h3 class="skill-category__title">Specialization</h3>
+                    <ul class="skill-list">
+                        <li><code>UI Engineering</code></li>
+                        <li><code>Accessibility (A11y)</code></li>
+                        <li><code>Animation & Motion</code></li>
+                        <li><code>Design Systems</code></li>
+                        <li><code>Responsive Design</code></li>
+                        <li><code>Web Standards</code></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section__title">Featured Projects</h2>
+            
+            <div class="projects__grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-card__inner">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);"></div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Design System Framework</h3>
+                            <p class="project-card__description">
+                                A comprehensive, scalable design system built with semantic CSS and component-based architecture.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="#" class="project-link" aria-label="View Design System Framework on GitHub">
+                                    GitHub
+                                    <span>→</span>
+                                </a>
+                                <a href="#" class="project-link" aria-label="Live demo of Design System Framework">
+                                    Live
+                                    <span>→</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-card__inner">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, #00d4ff 0%, #a040ea 100%);"></div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Interactive Data Dashboard</h3>
+                            <p class="project-card__description">
+                                Real-time analytics dashboard with smooth animations and responsive grid layout.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Canvas API</span>
+                                <span class="tech-tag">WebSockets</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="#" class="project-link" aria-label="View Interactive Data Dashboard on GitHub">
+                                    GitHub
+                                    <span>→</span>
+                                </a>
+                                <a href="#" class="project-link" aria-label="Live demo of Interactive Data Dashboard">
+                                    Live
+                                    <span>→</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-card__inner">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">E-Commerce Platform</h3>
+                            <p class="project-card__description">
+                                Full-stack e-commerce solution with advanced filtering, cart optimization, and checkout flow.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="#" class="project-link" aria-label="View E-Commerce Platform on GitHub">
+                                    GitHub
+                                    <span>→</span>
+                                </a>
+                                <a href="#" class="project-link" aria-label="Live demo of E-Commerce Platform">
+                                    Live
+                                    <span>→</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section__title">Experience & Education</h2>
+            
+            <div class="timeline">
+                <!-- Experience Items -->
+                <div class="timeline__item">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Senior Frontend Developer</h3>
+                        <p class="timeline__company">Tech Corporation Inc.</p>
+                        <p class="timeline__date">2022 - Present</p>
+                        <p class="timeline__description">
+                            Leading frontend architecture and mentoring junior developers. Implemented design systems and optimized performance metrics.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Experience Item -->
+                <div class="timeline__item">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Frontend Developer</h3>
+                        <p class="timeline__company">Digital Solutions Ltd.</p>
+                        <p class="timeline__date">2020 - 2022</p>
+                        <p class="timeline__description">
+                            Built responsive web applications with focus on accessibility. Maintained 95+ Lighthouse scores across all projects.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="timeline__item">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">B.Sc Information Technology</h3>
+                        <p class="timeline__company">Affiliated University</p>
+                        <p class="timeline__date">2020 - 2023</p>
+                        <p class="timeline__description">
+                            Specialized in web development, frontend technologies, and modern JavaScript frameworks. Graduated with distinction.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Certification -->
+                <div class="timeline__item">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Web Accessibility Specialist Certification</h3>
+                        <p class="timeline__company">International Web Accessibility Association</p>
+                        <p class="timeline__date">2021</p>
+                        <p class="timeline__description">
+                            Advanced certification in WCAG 2.1 standards and accessible web design practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section__title">Let's Connect</h2>
+            
+            <div class="contact__content">
+                <p class="contact__subtitle">
+                    Have a project in mind? Let's build something extraordinary together.
+                </p>
+
+                <form class="contact__form" id="contactForm" method="POST" action="https://formspree.io/f/YOUR_FORM_ID" novalidate>
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            class="form-input"
+                            placeholder="Your name"
+                            required
+                            aria-label="Your full name"
+                        >
+                        <label for="name" class="form-label">Name</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-input"
+                            placeholder="your.email@example.com"
+                            required
+                            aria-label="Your email address"
+                        >
+                        <label for="email" class="form-label">Email</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            id="subject" 
+                            name="subject" 
+                            class="form-input"
+                            placeholder="Project subject"
+                            required
+                            aria-label="Project subject"
+                        >
+                        <label for="subject" class="form-label">Subject</label>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            class="form-input form-textarea"
+                            placeholder="Tell me about your project..."
+                            rows="5"
+                            required
+                            aria-label="Your message"
+                        ></textarea>
+                        <label for="message" class="form-label">Message</label>
+                    </div>
+
+                    <button type="submit" class="button button--primary button--large" aria-label="Send your message">
+                        Send Message
+                        <span class="button__arrow">→</span>
+                    </button>
+                </form>
+
+                <div class="contact__social">
+                    <p class="contact__social-title">Follow</p>
+                    <ul class="social-links">
+                        <li>
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                                GitHub
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                                LinkedIn
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter profile">
+                                Twitter
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__text">
+                    Designed and built by Ms. Madhumitha Konar
+                </p>
+                <button class="footer__back-to-top" id="backToTop" aria-label="Back to top">
+                    ↑ Back to Top
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

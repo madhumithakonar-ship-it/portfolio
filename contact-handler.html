@@ -1,0 +1,72 @@
+<!-- CONTACT FORM HANDLER - GOOGLE SHEETS INTEGRATION -->
+<!-- 
+    This file provides instructions for setting up contact form data to save to Excel/Google Sheets
+    
+    STEPS TO SET UP:
+    
+    1. Go to Google Sheets and create a new spreadsheet
+    2. Name it "Portfolio Contacts" 
+    3. Create column headers:
+       - A: Timestamp
+       - B: Name
+       - C: Email
+       - D: Subject
+       - E: Message
+    
+    4. Go to Google Apps Script:
+       - Open your Google Sheet
+       - Click Tools > Script Editor
+       - Replace all code with the script below
+       - Deploy as web app
+       - Copy the deployment URL
+    
+    5. Update the formURL in main.js with your Google Apps Script URL
+-->
+
+<!-- GOOGLE APPS SCRIPT CODE (copy this to Apps Script editor) -->
+
+<!--
+function doPost(e) {
+  const sheet = SpreadsheetApp.openById("YOUR_SPREADSHEET_ID").getSheetByName("Sheet1");
+  
+  const timestamp = new Date();
+  const name = e.parameter.name || "";
+  const email = e.parameter.email || "";
+  const subject = e.parameter.subject || "";
+  const message = e.parameter.message || "";
+  
+  sheet.appendRow([timestamp, name, email, subject, message]);
+  
+  return ContentService.createTextOutput(JSON.stringify({
+    "result": "success",
+    "message": "Thank you! Your message has been received."
+  })).setMimeType(ContentService.MimeType.JSON);
+}
+
+// To export to Excel:
+// 1. In Google Sheets, select all data
+// 2. File > Download > Microsoft Excel (.xlsx)
+-->
+
+<!-- ALTERNATIVE: USING FORMSPREE (Simpler Setup) -->
+<!--
+1. Go to https://formspree.io
+2. Sign up and create a new form
+3. Copy your form endpoint (example: https://formspree.io/f/YOUR_FORM_ID)
+4. Update the contact form action in index.html with this endpoint
+5. Formspree automatically sends you emails AND allows CSV export
+
+Current form action in index.html:
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+-->
+
+<!-- ALTERNATIVE: USING SHEET.BEST (Free Google Sheets Integration) -->
+<!--
+1. Go to https://sheet.best/
+2. Create account
+3. Connect your Google Sheet
+4. Get your form endpoint
+5. Add to form action attribute
+
+This will automatically save all form submissions to your Google Sheet
+-->
